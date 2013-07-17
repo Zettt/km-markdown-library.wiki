@@ -16,4 +16,4 @@ One nifty feature version 2 adds is a process that removes all `#` from your tex
 
 ## Ordered List and Unordered List ##
 
-First, the name: why is it `List *, *, *` and `List 1, 2, 3` and not "Unordered List"? The reason is pretty simple, less brainpower required. I don't know about you, but whenever I hear unordered list I have to think for a moment that the unordered list is the one without the numbers. So I decided to go with the one that makes more sense. Think of it this way "Make a list with asterisks" or "Make a list with numbers".
+First, the name: why is it *List \*, \*, \** and *List 1, 2, 3* and not *Unordered List*? The reason is pretty simple, less brainpower required. I don't know about you, but whenever I hear unordered list I have to think for a moment that the unordered list is the one without the numbers. So I decided to go with the one that makes more sense. Think of it this way "Make a list with asterisks" or "Make a list with numbers".
