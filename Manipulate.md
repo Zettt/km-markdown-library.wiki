@@ -18,4 +18,20 @@ One nifty feature version 2 adds is a process that removes all `#` from your tex
 
 First, the name: why is it *List \*, \*, \** and *List 1, 2, 3* and not *Unordered List*? The reason is pretty simple, less brainpower required. I don't know about you, but whenever I hear unordered list I have to think for a moment that the unordered list is the one without the numbers. So I decided to go with the one that makes more sense. Think of it this way "Make a list with asterisks" or "Make a list with numbers".
 
-Lastly Rafael Bugajewski from [Juicy Cocktail](http://juicycocktail.com/ "Juicy Cocktail - Refreshing Apps for iPhone, iPad, iPod touch &amp; Mac") helped with the ordered list macro. This macro is smart enough to renumber a list. 
+Lastly Rafael Bugajewski from [Juicy Cocktail](http://juicycocktail.com/ "Juicy Cocktail - Refreshing Apps for iPhone, iPad, iPod touch &amp; Mac") helped with the ordered list macro. This macro is smart enough to number lists like this:
+
+1. foo
+2. bar
+    1. baz
+    2. foobar
+3. barbaz
+
+and not
+
+1. foo
+1. bar
+    1. baz
+    1. foobar
+1. barbaz
+
+Both will create the correct result once process with Markdown, but the first one is easier on the eye.
