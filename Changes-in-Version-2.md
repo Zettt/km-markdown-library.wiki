@@ -16,3 +16,7 @@
 	* This macro now has an additional option that allows you to Title Case text.
 * Preview and conversion
 	* There are two new macros that allow you to preview a selection in Marked or convert a selection to Markdown. In the latter case, results are put on the clipboard, i.e. text doesn't get replaced unintentionally.
+* Help
+	* There's now a help section included.
+	* Quickly access the MultiMarkdown Syntax Guide.
+	* Includes some information about me and a direct link to this documentation.
