@@ -17,6 +17,15 @@ Lastly the checkbox below allows you to make a link inline or a reference link. 
 
 ![Image Macro Screenshot](http://f.cl.ly/items/1k1d2e0E383J300U2M3c/km-markdown-library%20Image%20Macro%20Screenshot.png)
 
-
+The image macro *doesn't* use text selections. It is only meant to be used to insert an image URL. The alt text is the text that appears when you hover over it.   
+The image URL is the direct link to the image.  
+Version 1 used to output empty double quotes at the end, when its Image Title field was empty. With version 2 this is not the case anymore. Just leave it empty and it won't output that part.
 
 ## Footnote ##
+
+The Footnote macro is again a macro that *doesn't* work on text selections. It simply inserts a Markdown footnote at the bottom of your text.
+
+![Footnote Macro Screenshot](http://f.cl.ly/items/0b3N1X3B1j2B1N2E363w/km-markdown-library%20Footnote%20Macro%20Screenshot.png)
+
+Footnote Tag is the tag that's going to be used. This is the no whitespace tag text, which will appear as superscript numbers in continuos text.   
+Footnote Text is the text that will be inserted at the end of your text. Leave this empty to start editing footnote text right there after execution.
