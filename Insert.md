@@ -15,7 +15,7 @@ Lastly the checkbox below allows you to make a link inline or a reference link. 
 
 ## Image ##
 
-![http://f.cl.ly/items/1k1d2e0E383J300U2M3c/km-markdown-library%20Image%20Macro%20Screenshot.png)
+![Image Macro Screenshot](http://f.cl.ly/items/1k1d2e0E383J300U2M3c/km-markdown-library%20Image%20Macro%20Screenshot.png)
 
 
 
