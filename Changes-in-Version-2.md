@@ -2,7 +2,7 @@
 	* The system used to verify whether a selection exists now uses a better, more reliable, technique. This improvement also makes it possible to use these macros in every system language. (Yay, Germans!)
 * Visual
 	* All macros use custom icons for macros.
-	* Markdown Menu is now sorted		
+	* Markdown Menu is now sorted.
 * Wrapping text
 	* All text "wrappers" are now using *one* central KM6 Plug-In. All macros for formatting text, e.g. italic, bold, enclosing in brackets, etc.
 	* The plugin doesn't need to be compiled on every run, it is a generic AppleScript that "wraps" text with two given wrap characters. You can also use this plugin for your own macros!
