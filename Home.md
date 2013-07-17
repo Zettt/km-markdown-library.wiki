@@ -7,4 +7,3 @@ The macros are sorted by:
 3. [[Insert]] (includes Link macro description; not available from the same menu)
 4. [[Process]]
 5. [[Cleanup]]
-6. [[Help]]
