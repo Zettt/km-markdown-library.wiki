@@ -4,8 +4,7 @@ The macros are sorted by:
 
 1. [[Format]]
 2. [[Manipulate]]
-3. [[Insert]]
-4. [[Link]] (not available from the same menu)
-5. [[Process]]
-6. [[Cleanup]]
-7. [[Help]]
+3. [[Insert]] (included Link macro description; not available from the same menu)
+4. [[Process]]
+5. [[Cleanup]]
+6. [[Help]]
