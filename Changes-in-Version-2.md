@@ -1,5 +1,6 @@
 * General improvements:
-	* The system used to verify whether a selection exists now uses a better, more reliable, technique. This improvement also makes it possible to use these macros in every system language. (Yay, Germans!)
+	* The system used to check whether a selection exists now uses a better, more reliable, technique. This improvement also makes it possible to use these macros in every system language. (Yay, Germans!)
+	* Overall speed improvements. A lot of testing has been done to minimize execution and waiting time. Some macros run twice as fast, some even four times faster.
 * Visual
 	* All macros use custom icons for macros.
 	* Markdown Menu is now sorted.
