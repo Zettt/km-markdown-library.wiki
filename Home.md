@@ -1,6 +1,6 @@
 This is the help for km-markdown-library. 
 
-[[Changes in v2]]
+[[Changes in Version 2]]
 
 The macros are sorted by:
 
