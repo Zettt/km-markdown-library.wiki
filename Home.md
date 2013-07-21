@@ -1,5 +1,4 @@
-This is the help for km-markdown-library. 
-
+This is the help for Markdown for Keyboard Maestro. 
 [[Changes in Version 2]]
 
 The macros are sorted by:
