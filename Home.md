@@ -1,5 +1,7 @@
 This is the help for km-markdown-library. 
 
+[[Changes in v2]]
+
 The macros are sorted by:
 
 1. [[Format]]
