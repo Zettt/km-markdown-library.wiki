@@ -14,4 +14,4 @@ This makes it painlessly easy to wrap text in, say, AppleScript comment style:
 * Text: `%CurrentClipboard%`
 * WrapEnd: `*)`
 
-Text is a token text field. You can use all your tokens and variables here.
+Text is a [token text field](http://www.keyboardmaestro.com/documentation/6/tokens.html "Keyboard Maestro 6 Documentation: Text Tokens"). You can use all your tokens and variables here.
