@@ -1,0 +1,17 @@
+In the download is also a plugin included, which many macros use. It's called "Wrap Text". Install this folder in:
+
+    ~/Library/Application Support/Keyboard Maestro/Keyboard Maestro Actions/
+
+Relaunch the Editor and the Engine for changes to take effect. 
+
+This Wrap Text action is a generic Keyboard Maestro 6 Plugin that you can use to arbitrarily wrap text with characters of your choice. 
+
+![](http://f.cl.ly/items/223W1r081L3M2W1Q0a2V/Wrap%20Text%20Plugin.png)
+
+This makes it painlessly easy to wrap text in, say, AppleScript comment style:
+
+* WrapStart: `(*`
+* Text: `%CurrentClipboard%`
+* WrapEnd: `*)`
+
+Text is a token text field. You can use all your tokens and variables here.
