@@ -13,4 +13,4 @@ The macros are sorted by:
 
 # Donations #
 
-If you really want, donate a cup of tea or show your appreciation through a donation. Flattr is accepted. Thanks!
+If you really want to show your appreciation, use Flattr. Just star this repository. Thanks a lot!
