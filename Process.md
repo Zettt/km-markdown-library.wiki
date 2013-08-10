@@ -9,3 +9,7 @@ Obviously this is a one-time-only process and will not reflect any changes after
 This uses `mmd` to process a text selection and copy (without paste) the resulting HTML text to your clipboard. It will not replace your selection automatically. This is handy for people who want to keep their Markdown files in Markdown and only need to *publish* HTML. 
 
 If you prefer to replace text, enable the "Type the ⌘V Keystroke" action in this macro.
+
+## Markdownify ##
+
+Converts selected HTML text to Markdown using [Heck Yes Markdown](http://heckyesmarkdown.com "Heck Yes Markdown"). An internet connection is required for this to work.
