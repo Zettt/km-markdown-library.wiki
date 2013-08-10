@@ -23,3 +23,9 @@
 	* There's now a help section included.
 	* Quickly access the MultiMarkdown Syntax Guide.
 	* Includes some information about me and a direct link to this documentation.
+
+## Version 2.1 ##
+
+* Configuring the "Is Text Selected?" Helper is not required anymore. Keyboard Maestro 6.2 has a better way to do this.
+* The Footnote macro now auto-suggests a footnote tag based on the word the cursor is standing on.
+* New macro: “Markdownify”. Converts selected text using [Heck Yes Markdown](http://heckyesmarkdown.com "Heck Yes Markdown"). (Internet connection required)
