@@ -31,5 +31,5 @@
 * Configuring the "Is Text Selected?" Helper is not required anymore. Keyboard Maestro 6.2 has a better way to do this.
 * The Footnote macro now auto-suggests a footnote tag based on the word the cursor is standing on.
 * New macro: “Markdownify”. Converts selected text using [Heck Yes Markdown](http://heckyesmarkdown.com "Heck Yes Markdown"). 
-    * This macro checks whether your computer is online, if not it tries to use [Pandoc](http://johnmacfarlane.net/pandoc/ "Pandoc - About pandoc"). My script checks for Pandoc's availability in several common places. You may have to adjust this. 
-    * You can also just delete the "if online"-block and use Pandoc only, because I set Pandoc to use `--reference-links`.
+    * This macro checks whether your computer is online, if not it tries to use [Pandoc](http://johnmacfarlane.net/pandoc/ "Pandoc - About pandoc") instead. My script checks for Pandoc in several common places. Adjust this if necessary. 
+    * You may prefer to delete the "if online"-block and use Pandoc only, because Pandoc is set to use `--reference-links`. So on conversion there will be no inline links, just references.
