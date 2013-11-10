@@ -33,3 +33,4 @@
 * New macro: “Markdownify”. Converts selected text using [Heck Yes Markdown](http://heckyesmarkdown.com "Heck Yes Markdown"). 
     * This macro checks whether your computer is online, if not it tries to use [Pandoc](http://johnmacfarlane.net/pandoc/ "Pandoc - About pandoc") instead. My script checks for Pandoc in several common places. Adjust this if necessary. 
     * You may prefer to delete the "if online"-block and use Pandoc only, because Pandoc is set to use `--reference-links`. So on conversion all links will be converted to reference links, rather than inline links.
+* 2.1.1: Fixes bug where Header macro would not complete execution.
