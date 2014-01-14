@@ -34,3 +34,7 @@
     * This macro checks whether your computer is online, if not it tries to use [Pandoc](http://johnmacfarlane.net/pandoc/ "Pandoc - About pandoc") instead. My script checks for Pandoc in several common places. Adjust this if necessary. 
     * You may prefer to delete the "if online"-block and use Pandoc only, because Pandoc is set to use `--reference-links`. So on conversion all links will be converted to reference links, rather than inline links.
 * 2.1.1: Fixes bug where Header macro would not complete execution.
+* 2.1.2: 
+    * New feature: Preview with Marked now opens the Finder selected file if there is one.
+    * Known issues: Cleanup Table is broken. If you can read Perl and have some time at hand, I'd appreciate if you can fix this and maybe send me a pull request.
+    * Future features: I plan to look at Brett's [Strip Markdown Service](http://brettterpstra.com/2013/10/18/a-markdown-service-to-strip-markdown/) for the Remove Formatting macro.
