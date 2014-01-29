@@ -39,3 +39,7 @@
     * Fixes: There was a typo with a variable in a macro. Can't remember which one it was, but it's fixed now.
     * Known issues: Cleanup Table is broken. If you can read Perl and have some time at hand, I'd appreciate if you can fix this and maybe send me a pull request.
     * Future features: I plan to look at Brett's [Strip Markdown Service](http://brettterpstra.com/2013/10/18/a-markdown-service-to-strip-markdown/) for the Remove Formatting macro.
+* 2.1.3:
+    * New feature: Link macro now times out at about 5 seconds. This makes it more convenient when you want to insert a link from a site that is just a tad too slow. You can change the timeout manually, if you so desire.
+    * Fix: Link List from Clipboard has been updated by @fncll to incorporate Brett's own latest changes. Thanks for the fix!
+    * Fix: Cleanup Table now works. Sorry this was my bad. Fix provided also by @fncll.
