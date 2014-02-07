@@ -26,6 +26,16 @@
 	* Quickly access the MultiMarkdown Syntax Guide.
 	* Includes some information about me and a direct link to this documentation.
 
+## Version 2.2 ##
+
+Screencast for changes in v 2.2: [http://youtu.be/LsF0jtaeMmg](http://youtu.be/LsF0jtaeMmg)
+
+* List 1, 2, 3: This macro now allows you to dynamically change a list from and to other list styles, e.g. going from ordered to numbered, and vice versa. To change a list, simply change the first character of the list to: *, -, +, 1, 1. (or any other number).
+* ForMd: @drbunsen has granted permission to include ForMd in this library. It is not required to have a separate installation anymore. Therefore: the formd submodule has been removed, as has been the formd macro, but the old Link Inlines to References macro has also been replaced by ForMd, and is simply called Flip Link Style (ForMd). You can now easily switch link style as you go.
+* Fixed: Quote macro used to not replace empty lines with `>`. Sorry for the inconvenience!
+* Updated: Macros based on Brett Terpstra's Markdown Service Tools have been updated to v2.11.
+
+
 ## Version 2.1 ##
 
 * Configuring the "Is Text Selected?" Helper is not required anymore. Keyboard Maestro 6.2 has a better way to do this.
