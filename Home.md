@@ -1,6 +1,6 @@
 This is the help for Markdown for Keyboard Maestro. 
 
-[Changelog][Changes]
+[Changelog](Changes)
 
 The macros are sorted by:
 
