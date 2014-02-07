@@ -1,6 +1,6 @@
 This is the help for Markdown for Keyboard Maestro. 
 
-[[Changes in Version 2 and 2.1]]
+[Changelog][Changes]
 
 The macros are sorted by:
 
