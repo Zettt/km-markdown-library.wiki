@@ -1,3 +1,9 @@
+## Version 2.3 ##
+
+* Settings! We now have preferences for this macro library. There's a helper where you can set things like:
+    * `MMD__Double Quotes Style`: set to either `straight` or `smart` to make the library default to `"straight"` or `“smart”` quotes. 
+* Header macro: Gone is `←`, `→` to increase or decrease. Instead you can activate the macro and type `1-6` to insert the heading level directly. This is *much* faster than my previous solution.
+
 ## Version 2.2 ##
 
 Screencast for changes in v 2.2: [http://youtu.be/LsF0jtaeMmg](http://youtu.be/LsF0jtaeMmg)
