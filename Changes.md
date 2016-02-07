@@ -1,3 +1,9 @@
+## Version 2.4 ##
+
+* I've removed the ability to add affiliate tags. Other apps are much better at this, and I didn't use it *at all*. Please check out [SearchLink](http://brettterpstra.com/projects/searchlink/) by Brett Terpstra, and [Affiliate](https://geo.itunes.apple.com/de/app/affiliate/id789724698?at=1l3vpUb&ct=github&l=en&mt=12) by Bytesize. Coincidentally this is an affiliate link.
+* Convert Selection to HTML is faster now.
+* The convert to or from macros were confusingly named. This is fixed.
+
 ## Version 2.3 ##
 
 * Settings! We now have preferences for this macro library. There's a helper where you can set things like:
