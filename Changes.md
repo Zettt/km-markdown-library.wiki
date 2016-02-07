@@ -6,6 +6,7 @@
 * I've removed the ability to add affiliate tags. Other apps are much better at this, and I didn't use it *at all*. Please check out [SearchLink](http://brettterpstra.com/projects/searchlink/) by Brett Terpstra, and [Affiliate](https://geo.itunes.apple.com/de/app/affiliate/id789724698?at=1l3vpUb&ct=github&l=en&mt=12) by Bytesize. Coincidentally this is an affiliate link. This means that the setting for affiliate tags is obsolete. *You need to manually remove the `MMD__Add Affiliate Tags` variable from Keyboard Maestro!* Not removing the variable doesn't affect any function.
 * Convert Selection to HTML is faster now.
 * The convert to or from macros were confusingly named. This is fixed.
+* Known issues: I'm aware that the outdent and indent macros do not function properly.
 
 ## Version 2.3 ##
 
